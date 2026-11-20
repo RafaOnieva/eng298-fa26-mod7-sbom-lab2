@@ -196,7 +196,7 @@ Put together, this command line says, *"With admin privileges, show me all packa
 #### **Part 5 – Reflection**
 In your `reflection.md` file, answer the following in 2–3 sentences each:
 
-1. How does maintaining updated packages illustrate *complete mediation*?  
+1. What would *complete mediation* require when a process tries to open a protected file? How could patching help preserve that protection? 
 2. Why is generating a new SBOM after patching essential to assurance?  
 3. What risks persist when organizations delay system updates?  
 4. How does this exercise embody the *secure design lifecycle* principle?
